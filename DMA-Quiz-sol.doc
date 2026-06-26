@@ -1,0 +1,299 @@
+Q1. In which header file is malloc() declared?
+
+Answer: stdlib.h
+
+Explanation: The malloc() function is declared in the stdlib.h header file and is used to allocate memory dynamically during program execution.
+
+Q2. Which function initializes all allocated bytes to zero?
+
+Answer: calloc()
+
+Explanation: calloc() allocates memory for multiple elements and automatically initializes all allocated bytes to zero.
+
+Q3. Which function can increase or decrease the size of previously allocated memory?
+
+Answer: realloc()
+
+Explanation: realloc() changes the size of an already allocated memory block without losing the existing data whenever possible.
+
+Q4. Which operator is used for dynamic memory allocation in C++?
+
+Answer: new
+
+Explanation: The new operator allocates memory dynamically from the heap and returns the address of the allocated memory.
+
+Q5. Memory allocated using new resides in which memory region?
+
+Answer: Heap
+
+Explanation: The new operator allocates memory from the heap, which remains available until explicitly released using delete.
+
+Q6. Where are local variables usually stored?
+
+Answer: Stack
+
+Explanation: Local variables are automatically stored in stack memory and are destroyed when the function returns.
+
+Q7. How should an array allocated using new be deallocated?
+
+Answer: delete[] arr;
+
+Explanation: Arrays created with new[] must be released using delete[] to properly free all allocated elements.
+
+Q8. What is true regarding malloc()?
+
+Answer: Returns void*
+
+Explanation: malloc() returns a generic pointer (void*) to the allocated memory block and does not call constructors.
+
+Q9. What is true regarding new?
+
+Answer: Calls constructor
+
+Explanation: When memory for an object is allocated using new, the object's constructor is automatically invoked.
+
+Q10. What is a memory leak?
+
+Answer: Allocated memory is never released.
+
+Explanation: A memory leak occurs when dynamically allocated memory is not freed, causing wasted memory resources.
+
+Q11. Which pointer refers to already deallocated memory?
+
+Answer: Dangling pointer
+
+Explanation: A dangling pointer points to a memory location that has already been freed.
+
+Q12. Which pointer is never initialized?
+
+Answer: Wild pointer
+
+Explanation: A wild pointer contains an undefined memory address because it has not been initialized.
+
+Q13. What is true about nullptr in C++?
+
+Answer: It is a type-safe null pointer.
+
+Explanation: nullptr was introduced in C++11 to represent a null pointer safely and unambiguously.
+
+Q14. Which memory allocation is generally faster?
+
+Answer: Stack allocation
+
+Explanation: Stack memory allocation is faster because memory management is handled automatically using simple push and pop operations.
+
+Q15. Which memory is automatically reclaimed after a function returns?
+
+Answer: Stack
+
+Explanation: Local variables stored on the stack are automatically destroyed when the function execution ends.
+
+Q16. What happens if delete is applied twice to the same pointer?
+
+Answer: Undefined behavior
+
+Explanation: Deleting the same memory location twice may cause crashes or unpredictable program behavior.
+
+Q17. Which memory region commonly suffers from fragmentation?
+
+Answer: Heap
+
+Explanation: Frequent allocation and deallocation in heap memory can create fragmented free spaces.
+
+Q18. What is external fragmentation?
+
+Answer: Free memory scattered in small blocks.
+
+Explanation: External fragmentation occurs when free memory exists but is divided into many small non-contiguous blocks.
+
+Q19. What is internal fragmentation?
+
+Answer: Unused space inside an allocated block.
+
+Explanation: Internal fragmentation occurs when allocated memory is larger than the actual memory required.
+
+Q20. Which of the following uses dynamic memory internally?
+
+Answer: All of these (vector, string, list)
+
+Explanation: STL containers dynamically allocate memory to store and manage their data efficiently.
+
+Q21. Which allocation strategy does the stack follow?
+
+Answer: LIFO (Last In First Out)
+
+Explanation: The most recently added item is removed first from the stack.
+
+Q22. What does heap memory generally support?
+
+Answer: Dynamic allocation
+
+Explanation: Heap memory allows memory allocation and deallocation during runtime.
+
+Q23. Which situation may cause stack overflow?
+
+Answer: Infinite recursion
+
+Explanation: Infinite recursive calls continuously consume stack space until it is exhausted.
+
+Q24. Recursive functions primarily consume which memory?
+
+Answer: Stack memory
+
+Explanation: Every recursive function call creates a new stack frame in stack memory.
+
+Q25. What is printed by int *p = new int; cout << p;?
+
+Answer: Address of allocated heap memory
+
+Explanation: Printing a pointer variable displays the memory address it stores.
+
+Q26. What is printed by int x=10; int *p=&x; cout<<*p;?
+
+Answer: 10
+
+Explanation: The dereference operator * accesses the value stored at the address.
+
+Q27. Which operator returns the address of a variable?
+
+Answer: &
+
+Explanation: The address-of operator (&) returns the memory address of a variable.
+
+Q28. Which operator accesses the value stored at an address?
+
+Answer: *
+
+Explanation: The dereference operator (*) accesses the value stored at a memory location.
+
+Q29. What is true about delete p;?
+
+Answer: It deletes heap memory pointed by p.
+
+Explanation: delete releases the dynamically allocated memory associated with the pointer.
+
+Q30. Can free() be safely used on memory allocated using new?
+
+Answer: No, it is undefined behavior.
+
+Explanation: Memory allocated with new must be released using delete.
+
+Q31. Can delete be safely used on memory allocated using malloc()?
+
+Answer: No, it is undefined behavior.
+
+Explanation: Memory allocated using malloc() must be released using free().
+
+Q32. Which memory allocation happens at runtime?
+
+Answer: Dynamic allocation
+
+Explanation: Dynamic memory allocation occurs while the program is executing.
+
+Q33. Which memory allocation size is usually fixed before program execution?
+
+Answer: Static allocation
+
+Explanation: Static allocation reserves memory before the program starts running.
+
+Q34. Which of the following typically requires a pointer to access allocated memory?
+
+Answer: All of these (malloc(), calloc(), new)
+
+Explanation: Dynamically allocated memory is accessed through pointers.
+
+Q35. Which language introduced new and delete operators?
+
+Answer: C++
+
+Explanation: C++ introduced new and delete for object-oriented dynamic memory management.
+
+Q36. What is static binding also known as?
+
+Answer: Early binding
+
+Explanation: Function calls are resolved during compile time.
+
+Q37. What is dynamic binding also known as?
+
+Answer: Late binding
+
+Explanation: Function calls are resolved during runtime.
+
+Q38. Virtual functions in C++ use which type of binding?
+
+Answer: Late binding
+
+Explanation: Virtual functions enable runtime polymorphism through dynamic dispatch.
+
+Q39. Function overloading is an example of what?
+
+Answer: Compile-time polymorphism
+
+Explanation: The compiler determines which function to call based on arguments.
+
+Q40. Function overriding with virtual functions is an example of what?
+
+Answer: Runtime polymorphism
+
+Explanation: The function to execute is determined at runtime.
+
+Q41. Which architecture stores instructions and data in the same memory?
+
+Answer: Von Neumann Architecture
+
+Explanation: A single memory space is used for both program instructions and data.
+
+Q42. Which architecture separates instruction memory and data memory?
+
+Answer: Harvard Architecture
+
+Explanation: Separate memory units are used for instructions and data.
+
+Q43. Who mainly manages heap memory?
+
+Answer: Runtime system and operating system support
+
+Explanation: Heap memory allocation and deallocation are managed by runtime libraries and OS mechanisms.
+
+Q44. Which STL container performs dynamic memory allocation automatically?
+
+Answer: vector
+
+Explanation: A vector automatically expands its storage as elements are added.
+
+Q45. Why were smart pointers introduced?
+
+Answer: To solve memory leaks and ownership issues.
+
+Explanation: Smart pointers automatically manage memory and reduce manual errors.
+
+Q46. Which smart pointer allows only one owner?
+
+Answer: unique_ptr
+
+Explanation: A unique_ptr exclusively owns an object and cannot be copied.
+
+Q47. Which smart pointer allows multiple owners?
+
+Answer: shared_ptr
+
+Explanation: Multiple shared_ptr objects can share ownership of the same resource.
+
+Q48. Which smart pointer cannot be copied?
+
+Answer: unique_ptr
+
+Explanation: Copying is disabled to ensure single ownership.
+
+Q49. Which smart pointer observes a shared_ptr without owning it?
+
+Answer: weak_ptr
+
+Explanation: weak_ptr provides access to an object managed by shared_ptr without increasing its reference count.
+
+Q50. Which is NOT a disadvantage of Dynamic Memory Allocation?
+
+Answer: Flexible memory usage
+
+Explanation: Flexible memory usage is an advantage because memory can be allocated according to program requirements at runtime.
